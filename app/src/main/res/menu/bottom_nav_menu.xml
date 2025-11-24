@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_transactions"
+        android:title="Transactions"
+        android:icon="@drawable/transactionicon" />
+    <item
+        android:id="@+id/nav_analysis"
+        android:title="Analysis"
+        android:icon="@drawable/analyticicon" />
+    <item
+        android:id="@+id/nav_budget"
+        android:title="Budget"
+        android:icon="@drawable/budgeticon" />
+    <item
+        android:id="@+id/nav_settings"
+        android:title="Settings"
+        android:icon="@drawable/settings" />
+</menu>

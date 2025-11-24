@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="current_password_layout" type="id" />
+    <item name="current_password_input" type="id" />
+    <item name="new_password_layout" type="id" />
+    <item name="new_password_input" type="id" />
+    <item name="confirm_password_layout" type="id" />
+    <item name="confirm_password_input" type="id" />
+    <item name="cancel_password_button" type="id" />
+    <item name="save_password_button" type="id" />
+</resources>

@@ -1,0 +1,29 @@
+<resources>
+    <string-array name="categories">
+        <item>Food</item>
+        <item>Transport</item>
+        <item>Bills</item>
+        <item>Entertainment</item>
+        <item>Other</item>
+
+    </string-array>
+
+    <string-array name="currencies">
+        <item>USD</item>
+        <item>EUR</item>
+        <item>LKR</item>
+    </string-array>
+
+    <string-array name="filter_modes">
+        <item>Filter by Exact Date</item>
+        <item>Filter by Month</item>
+        <item>Filter by Date Range</item>
+    </string-array>
+
+    <string-array name="gender_options">
+        <item>Male</item>
+        <item>Female</item>
+        <item>Other</item>
+    </string-array>
+
+</resources>

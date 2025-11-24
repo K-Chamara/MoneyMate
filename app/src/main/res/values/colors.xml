@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary_green">#4CAF50</color>
+    <color name="accent_orange">#FF9800</color>
+    <color name="background_light">#F5F5F5</color>
+    <color name="text_dark">#212121</color>
+    <color name="shadow_color">#1F000000</color>
+    <color name="lightGreen">#cbffb3</color>
+    <color name="DarkGreen">#216203</color>
+    <color name="red">#FF0000</color>
+
+    <!-- New Colors -->
+    <color name="gray_200">#EEEEEE</color>
+    <color name="gray_500">#9E9E9E</color>
+    <color name="gray_600">#757575</color>
+    <color name="purple_500">#6200EA</color>
+    <color name="gradient_start">#E8F5E9</color>
+    <color name="gradient_end">#C8E6C9</color>
+
+
+    <!-- New Colors -->
+    <color name="soft_blue_gray">#E8F0FE</color>
+    <color name="teal">#26A69A</color>
+    <color name="darkTeal">#26A69A</color>#00695C
+    <color name="coral">#FF6F61</color>
+    <color name="deep_purple">#7B1FA2</color>
+    <color name="amber">#FFA726</color>
+
+
+    <color name="income_primary">#23c475</color>
+    <color name="expense_primary">#ff837c</color>
+    <color name="income_gradient_start">#D0EDFF</color> <!-- pastel blue -->
+    <color name="income_gradient_end">#A0FFE3</color> <!-- pastel green -->
+    <color name="expense_gradient_start">#FFE1CB</color>
+    <color name="expense_gradient_end">#FFD6E3</color>
+    <color name="glass_white">#F2F4F680</color>
+    <color name="category_pill_text">#1469CC</color>
+    <color name="category_pill_bg_income">#E0F9ED</color>
+    <color name="category_pill_bg_expense">#FFEDE7</color>
+    <color name="amount_income">#23c475</color>
+    <color name="amount_expense">#ff837c</color>
+    <color name="card_bg_mid">#f7fafd</color>
+    <color name="icon_tint_default">#1192C5</color>
+    <color name="type_badge_income">#23c475</color>
+    <color name="type_badge_expense">#ff837c</color>
+    <color name="date_icon_gray">#919191</color>
+
+    <color name="gray_700">#455A64</color>
+    <color name="dark_green">#008000</color>
+    <color name="low_yellow">#FFFDD0</color>
+
+
+    <!-- New modern colors -->
+    <color name="gradient_mid">#FF8A65</color>  <!-- Orange -->
+    <color name="accent_purple">#AB47BC</color> <!-- Purple for tabs and buttons -->
+    <color name="field_background">#FFFFFF</color> <!-- White for input fields -->
+    <color name="field_stroke">#E0E0E0</color>   <!-- Light gray for field borders -->
+    <color name="text_hint">#757575</color>      <!-- Gray for hints -->
+
+
+    <color name="blue">#0000FF</color>
+    <color name="background_soft_blue">#E1F5FE</color>
+
+
+    <!-- Category-specific colors for transaction category pill -->
+    <color name="category_food">#4CAF50</color>      <!-- Green -->
+    <color name="category_other">#F44336</color>     <!-- Red -->
+    <color name="category_entertainment">#2196F3</color> <!-- Blue -->
+    <color name="category_billing">#AB47BC</color>   <!-- Purple -->
+    <color name="category_transport">#FF9800</color> <!-- Orange -->
+
+
+</resources>
